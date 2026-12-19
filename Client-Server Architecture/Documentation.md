@@ -352,8 +352,7 @@ Render page                    Return HTML/CSS/JS/images
 - **MDN — HTTP:** <https://developer.mozilla.org/en-US/docs/Web/HTTP>
 - **MDN — HTTP status codes:** <https://developer.mozilla.org/en-US/docs/Web/HTTP/Status>
 - **MDN — DNS:** <https://developer.mozilla.org/en-US/docs/Glossary/DNS>
-- **RFC 9110 — HTTP Semantics:** <https://www.rfc-editor.org/rfc/rfc9110>
-- **RFC 1034 — Domain Names:** <https://www.rfc-editor.org/rfc/rfc1034>
+
 
 ---
 
