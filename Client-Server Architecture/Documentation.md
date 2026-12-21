@@ -296,36 +296,6 @@ Once the browser receives the HTML, CSS and JavaScript from the server, it must 
 
 The model does not care about physical location — `localhost` and a remote data centre are the same conversation, just over a different network path.
 
----
-
-## 🧠 Quick Reference Cheat Sheet
-
-```text
-CLIENT                          SERVER
-  │  ── HTTP Request ──────────▶  │
-  │                                │  process request
-  │                                │  (fetch DB / run code)
-  │  ◀────────── HTTP Response ──  │
-  │                                │
-  ▼                                ▼
-Render page                    Return HTML/CSS/JS/images
-```
-
-| Question | Answer |
-|---|---|
-| Who initiates? | The **client** |
-| Who responds? | The **server** |
-| What protocol? | **HTTP/HTTPS** |
-| What carries the address? | **URL** (scheme + host + port + path + query + fragment) |
-| What carries the action? | **HTTP method** (GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS) |
-| What carries the outcome? | **HTTP status code** (1xx–5xx) |
-| How is the server found? | **DNS** resolves the domain to an IP address |
-| Default ports? | HTTP **80**, HTTPS **443** |
-| Can they be on the same machine? | **Yes** — e.g. `localhost` during development |
-| Is the model always client-initiated? | Yes in the traditional model; **WebSockets** allow server push as an extension |
-
----
-
 ## 📚 Glossary
 
 | Term | Meaning |
